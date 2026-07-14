@@ -1,0 +1,185 @@
+{
+  "site": {
+    "title": "Gorilla Glu & Lil Naku",
+    "description": "Official artist website"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "tour": "Tour",
+    "music": "Music",
+    "videos": "Videos",
+    "merch": "Merch",
+    "contacts": "Contact",
+    "socials": "Socials"
+  },
+  "hero": {
+    "subtitle": "Gorilla Glu & Lil Naku",
+    "cta_listen": "Listen Now",
+    "cta_tour": "Tour Dates",
+    "cta_merch": "Merch Preorder",
+    "cta_videos": "Watch Videos"
+  },
+  "home": {
+    "about_title": "Russian Duo Taking Over the West",
+    "about_text": "Gorilla Glu and Lil Naku — a duo from a small Russian town, bringing post-Soviet energy and raw village roots to the global stage. Signed with Atlantic Records / Hitmaker, collaborating with Western artists, and building a cult following worldwide.",
+    "latest_release": "Latest Release",
+    "listen_on": "Listen on",
+    "subscribe_title": "Stay Updated",
+    "subscribe_text": "Subscribe to get notified about new releases, tour dates, and merch drops",
+    "subscribe_placeholder": "Your email",
+    "subscribe_button": "Subscribe",
+    "name_placeholder": "Name",
+    "country_placeholder": "Country",
+    "consent_text": "I agree to receive updates and accept the privacy policy"
+  },
+  "about": {
+    "title": "About",
+    "intro": "Gorilla Glu and Lil Naku — a Russian duo from a small town. Village roots. Post-Soviet energy. Internet culture. Modern trap sound. This is the new wave coming out of Russia.",
+    "story_title": "The Story",
+    "story_text": "From a small town to the world stage. Two guys with a unique sound, a raw aesthetic, and a vision that transcends borders. Every track is a statement. Every show is a experience.",
+    "growth_title": "The Vibe",
+    "growth_text": "A blend of Russian village aesthetics and modern trap. Post-Soviet energy meets Western production. It's raw, it's real, it's different.",
+    "western_title": "Western Breakthrough",
+    "western_text": "Signed with Atlantic Records / Hitmaker, collaborating with Western artists, and building an international fanbase that keeps growing.",
+    "achievements_title": "Highlights",
+    "achievement_1": "Atlantic Records / Hitmaker deal",
+    "achievement_2": "Western artist collaborations",
+    "achievement_3": "International streaming releases",
+    "achievement_4": "Festival performances",
+    "achievement_5": "Growing global fanbase",
+    "contact_title": "Contact",
+    "contact_management": "Management",
+    "contact_booking": "Booking",
+    "contact_press": "Press",
+    "contact_collab": "Collaborations"
+  },
+  "tour": {
+    "title": "Tour & Shows",
+    "upcoming": "Upcoming Shows",
+    "past": "Past Shows",
+    "festivals": "Festivals",
+    "club_shows": "Club Shows",
+    "tickets": "Tickets",
+    "all_shows": "All Shows",
+    "no_shows": "No confirmed shows yet",
+    "formats": {
+      "solo_concert": "Solo Concert",
+      "festival": "Festival",
+      "club_show": "Club Show",
+      "media_performance": "Media Performance"
+    },
+    "statuses": {
+      "announced": "Announced",
+      "tickets_soon": "Tickets Soon",
+      "tickets_available": "Tickets Available",
+      "sold_out": "Sold Out",
+      "completed": "Completed"
+    }
+  },
+  "music": {
+    "title": "Music",
+    "types": {
+      "single": "Single",
+      "ep": "EP",
+      "album": "Album",
+      "remix": "Remix",
+      "feature": "Feature"
+    },
+    "listen": "Listen",
+    "featured": "Feat."
+  },
+  "videos": {
+    "title": "Videos",
+    "types": {
+      "music_video": "Music Video",
+      "live": "Live",
+      "backstage": "Backstage",
+      "reality": "Reality",
+      "montage": "Montage",
+      "tiktok_edit": "TikTok Edit"
+    },
+    "watch": "Watch",
+    "no_videos": "No videos yet"
+  },
+  "merch": {
+    "title": "Merch",
+    "preorder": "Preorder",
+    "preorder_text": "This item is available for preorder. Shipping starts approximately 2 months after the preorder launch date.",
+    "shop_now": "Shop Now",
+    "add_to_cart": "Add to Cart",
+    "size": "Size",
+    "size_chart": "Size Chart",
+    "description": "Description",
+    "composition": "Composition",
+    "country": "Country of Origin",
+    "shipping_info": "Shipping Info",
+    "cart": "Cart",
+    "empty_cart": "Cart is empty",
+    "checkout": "Checkout",
+    "total": "Total",
+    "quantity": "Quantity",
+    "remove": "Remove",
+    "order_form": "Order Details",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "city": "City",
+    "country_order": "Country",
+    "postal_code": "Postal Code",
+    "place_order": "Place Preorder",
+    "order_success": "Order Placed!",
+    "order_success_text": "We sent a confirmation to your email. Shipping starts in approximately 2 months.",
+    "faq_title": "Shipping FAQ",
+    "faq_delivery": "Worldwide shipping available. Delivery times vary by region.",
+    "faq_returns": "Returns accepted within 14 days of receipt. Item must be in original packaging.",
+    "faq_shipping": "Shipping starts approximately 2 months after the preorder launch date."
+  },
+  "contacts": {
+    "title": "Contact",
+    "form_title": "Get in Touch",
+    "name": "Name",
+    "email": "Email",
+    "company": "Company",
+    "request_type": "Request Type",
+    "message": "Message",
+    "send": "Send",
+    "success": "Message sent! We'll get back to you soon.",
+    "request_types": {
+      "booking": "Booking",
+      "press": "Press",
+      "collaboration": "Collaboration",
+      "merch": "Merch",
+      "other": "Other"
+    }
+  },
+  "socials": {
+    "title": "Socials",
+    "follow": "Follow Us"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "admin": {
+    "title": "Admin",
+    "dashboard": "Dashboard",
+    "orders": "Orders",
+    "products": "Products",
+    "shows": "Shows",
+    "releases": "Releases",
+    "videos": "Videos",
+    "login": "Login",
+    "logout": "Logout",
+    "export": "Export",
+    "save": "Save",
+    "delete": "Delete",
+    "add": "Add",
+    "edit": "Edit",
+    "filter": "Filter",
+    "status": "Status"
+  },
+  "language_switch": "RU"
+}
